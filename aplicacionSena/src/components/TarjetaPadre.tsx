@@ -35,12 +35,12 @@ const estilos = StyleSheet.create({
         padding: 20,
     },
     valores: {
-        color: "#0f0fed",
+        color: "#8f4eda",
         fontSize: 20,
         marginVertical: 4,
     },
     titulo: {
-        color: "#44e667",
+        color: "#7677c7",
         fontSize: 30,
         marginBottom: 10,
     },
