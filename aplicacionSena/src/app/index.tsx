@@ -17,6 +17,7 @@ const estilos = StyleSheet.create({
   titulo: {
     color: "#fd0909",
     fontSize: 30,
+    marginBottom: 20,
   },
   contenedor: {
     flex: 1,

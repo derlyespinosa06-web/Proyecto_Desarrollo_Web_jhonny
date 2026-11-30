@@ -15,7 +15,7 @@ export default function Boton({ texto, onPress }: Props) {
 
 const estilos = StyleSheet.create({
     Boton: {
-        backgroundColor: "#2e3c7d",
+        backgroundColor: "#8672df",
         borderRadius: 6,
         flexDirection: "column",
         alignItems: "center",
