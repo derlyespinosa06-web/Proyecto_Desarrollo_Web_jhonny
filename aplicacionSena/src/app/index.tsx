@@ -9,7 +9,7 @@ const inicio = () => {
       <ThemedText type="title" style={estilos.titulo}>
         AppSena
       </ThemedText>
-      {/* Usar mis componentes */}
+      {/* Usar mis componentes : */}
       <TarjetaPadre />
     </ThemedView>
   );
